@@ -11,6 +11,8 @@ DOMAIN,site.new
 DOMAIN,sites.new
 DOMAIN,spreadsheet.new
 DOMAIN,website.new
+DOMAIN-SUFFIX,blogger.com
+DOMAIN-SUFFIX,chrome.com
 DOMAIN-SUFFIX,chromebook.com
 DOMAIN-SUFFIX,chromecast.com
 DOMAIN-SUFFIX,chromeos.dev
